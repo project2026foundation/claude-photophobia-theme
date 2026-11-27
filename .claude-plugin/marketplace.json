@@ -1,0 +1,5 @@
+{
+  "name": "claude-photophobia-theme",
+  "owner": { "name": "project2026foundation" },
+  "plugins": [{ "name": "photophobia", "source": "./" }]
+}
